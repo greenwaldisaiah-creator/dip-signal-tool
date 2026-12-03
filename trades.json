@@ -186,6 +186,23 @@
       "target_pct": 2.12,
       "stop_pct": 3.18,
       "hold_days_est": 2
+    },
+    {
+      "symbol": "XLC",
+      "opened_at": "2026-12-03T16:37:09.351884+00:00",
+      "entry": 107.76,
+      "stop": 103.78,
+      "target": 110.42,
+      "shares": 0.927988,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 41.0,
+      "mode": "intraday",
+      "alerted": false,
+      "rr": 0.67,
+      "target_pct": 2.47,
+      "stop_pct": 3.69,
+      "hold_days_est": 3
     }
   ],
   "closed": [
