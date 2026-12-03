@@ -169,6 +169,23 @@
       "target_pct": 3.73,
       "stop_pct": 5.6,
       "hold_days_est": 2
+    },
+    {
+      "symbol": "AAPL",
+      "opened_at": "2026-12-03T16:04:18.218582+00:00",
+      "entry": 343.97,
+      "stop": 333.04,
+      "target": 351.27,
+      "shares": 0.290723,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 54.0,
+      "mode": "intraday",
+      "alerted": false,
+      "rr": 0.67,
+      "target_pct": 2.12,
+      "stop_pct": 3.18,
+      "hold_days_est": 2
     }
   ],
   "closed": [
