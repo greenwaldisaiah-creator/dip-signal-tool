@@ -86,23 +86,6 @@
       "hold_days_est": 2
     },
     {
-      "symbol": "META",
-      "opened_at": "2026-12-02T15:21:27.818342+00:00",
-      "entry": 641.8,
-      "stop": 605.88,
-      "target": 665.77,
-      "shares": 0.155812,
-      "cost": 100.0,
-      "tier": "WATCH",
-      "score": 43.1,
-      "mode": "intraday",
-      "alerted": false,
-      "rr": 0.67,
-      "target_pct": 3.73,
-      "stop_pct": 5.6,
-      "hold_days_est": 2
-    },
-    {
       "symbol": "MSFT",
       "opened_at": "2026-12-05T02:55:39.814225+00:00",
       "entry": 450.0,
@@ -4248,6 +4231,30 @@
       "pnl": 2.12,
       "costs_usd": 0.0,
       "pnl_pct": 2.12
+    },
+    {
+      "symbol": "META",
+      "opened_at": "2026-12-02T15:21:27.818342+00:00",
+      "entry": 641.8,
+      "stop": 605.88,
+      "target": 665.77,
+      "shares": 0.155812,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 43.1,
+      "mode": "intraday",
+      "alerted": false,
+      "rr": 0.67,
+      "target_pct": 3.73,
+      "stop_pct": 5.6,
+      "hold_days_est": 2,
+      "exit": 665.77,
+      "exit_reason": "target",
+      "exit_date": "2026-12-08",
+      "closed_at": "2026-12-09T05:42:20.711877+00:00",
+      "pnl": 3.73,
+      "costs_usd": 0.0,
+      "pnl_pct": 3.73
     }
   ]
 }
