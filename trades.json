@@ -1,23 +1,6 @@
 {
   "open": [
     {
-      "symbol": "XLE",
-      "opened_at": "2026-11-10T03:34:19.646182+00:00",
-      "entry": 61.82,
-      "stop": 59.09,
-      "target": 66.91,
-      "shares": 1.617599,
-      "cost": 100.0,
-      "tier": "WATCH",
-      "score": 53.1,
-      "mode": "eod",
-      "alerted": false,
-      "rr": 1.86,
-      "target_pct": 8.23,
-      "stop_pct": 4.42,
-      "hold_days_est": 6
-    },
-    {
       "symbol": "SPY",
       "opened_at": "2026-11-20T02:19:49.219599+00:00",
       "entry": 715.87,
@@ -4255,6 +4238,30 @@
       "pnl": 3.73,
       "costs_usd": 0.0,
       "pnl_pct": 3.73
+    },
+    {
+      "symbol": "XLE",
+      "opened_at": "2026-11-10T03:34:19.646182+00:00",
+      "entry": 61.82,
+      "stop": 59.09,
+      "target": 66.91,
+      "shares": 1.617599,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 53.1,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 1.86,
+      "target_pct": 8.23,
+      "stop_pct": 4.42,
+      "hold_days_est": 6,
+      "exit": 62.82,
+      "exit_reason": "time",
+      "exit_date": "2026-12-09",
+      "closed_at": "2026-12-10T09:33:18.321842+00:00",
+      "pnl": 1.57,
+      "costs_usd": 0.0508,
+      "pnl_pct": 1.57
     }
   ]
 }
