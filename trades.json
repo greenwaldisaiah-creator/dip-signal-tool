@@ -67,6 +67,40 @@
       "target_pct": 3.78,
       "stop_pct": 2.75,
       "hold_days_est": 5
+    },
+    {
+      "symbol": "XLE",
+      "opened_at": "2026-12-12T11:04:00.892452+00:00",
+      "entry": 58.82,
+      "stop": 56.91,
+      "target": 62.05,
+      "shares": 1.700102,
+      "cost": 100.0,
+      "tier": "STRONG",
+      "score": 73.0,
+      "mode": "eod",
+      "alerted": true,
+      "rr": 1.69,
+      "target_pct": 5.49,
+      "stop_pct": 3.25,
+      "hold_days_est": 6
+    },
+    {
+      "symbol": "XLU",
+      "opened_at": "2026-12-12T11:04:00.892469+00:00",
+      "entry": 41.81,
+      "stop": 40.85,
+      "target": 43.61,
+      "shares": 2.391772,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 50.9,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 1.87,
+      "target_pct": 4.31,
+      "stop_pct": 2.3,
+      "hold_days_est": 6
     }
   ],
   "closed": [
