@@ -84,6 +84,23 @@
       "target_pct": 4.94,
       "stop_pct": 2.41,
       "hold_days_est": 7
+    },
+    {
+      "symbol": "MSFT",
+      "opened_at": "2026-12-19T00:28:37.912546+00:00",
+      "entry": 414.4,
+      "stop": 391.66,
+      "target": 462.57,
+      "shares": 0.241313,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 50.0,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 2.12,
+      "target_pct": 11.62,
+      "stop_pct": 5.49,
+      "hold_days_est": 7
     }
   ],
   "closed": [
