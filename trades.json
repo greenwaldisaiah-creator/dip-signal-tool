@@ -35,23 +35,6 @@
       "hold_days_est": 6
     },
     {
-      "symbol": "XLE",
-      "opened_at": "2026-12-17T01:48:37.972771+00:00",
-      "entry": 57.19,
-      "stop": 55.36,
-      "target": 61.07,
-      "shares": 1.748557,
-      "cost": 100.0,
-      "tier": "WATCH",
-      "score": 64.0,
-      "mode": "eod",
-      "alerted": false,
-      "rr": 2.12,
-      "target_pct": 6.78,
-      "stop_pct": 3.2,
-      "hold_days_est": 7
-    },
-    {
       "symbol": "XLP",
       "opened_at": "2026-12-17T01:48:37.972791+00:00",
       "entry": 87.72,
@@ -4454,6 +4437,30 @@
       "pnl": 11.62,
       "costs_usd": 0.0,
       "pnl_pct": 11.62
+    },
+    {
+      "symbol": "XLE",
+      "opened_at": "2026-12-17T01:48:37.972771+00:00",
+      "entry": 57.19,
+      "stop": 55.36,
+      "target": 61.07,
+      "shares": 1.748557,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 64.0,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 2.12,
+      "target_pct": 6.78,
+      "stop_pct": 3.2,
+      "hold_days_est": 7,
+      "exit": 61.07,
+      "exit_reason": "target",
+      "exit_date": "2026-12-22",
+      "closed_at": "2026-12-23T01:22:19.709863+00:00",
+      "pnl": 6.78,
+      "costs_usd": 0.0,
+      "pnl_pct": 6.78
     }
   ]
 }
