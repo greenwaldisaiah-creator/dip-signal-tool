@@ -67,6 +67,23 @@
       "target_pct": 4.94,
       "stop_pct": 2.41,
       "hold_days_est": 7
+    },
+    {
+      "symbol": "AMZN",
+      "opened_at": "2026-12-24T19:39:47.896536+00:00",
+      "entry": 272.12,
+      "stop": 262.42,
+      "target": 278.6,
+      "shares": 0.367485,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 40.0,
+      "mode": "intraday",
+      "alerted": false,
+      "rr": 0.67,
+      "target_pct": 2.38,
+      "stop_pct": 3.56,
+      "hold_days_est": 2
     }
   ],
   "closed": [
