@@ -1,23 +1,6 @@
 {
   "open": [
     {
-      "symbol": "XLU",
-      "opened_at": "2026-12-12T11:04:00.892469+00:00",
-      "entry": 41.81,
-      "stop": 40.85,
-      "target": 43.61,
-      "shares": 2.391772,
-      "cost": 100.0,
-      "tier": "WATCH",
-      "score": 50.9,
-      "mode": "eod",
-      "alerted": false,
-      "rr": 1.87,
-      "target_pct": 4.31,
-      "stop_pct": 2.3,
-      "hold_days_est": 6
-    },
-    {
       "symbol": "AAPL",
       "opened_at": "2026-12-15T15:25:24.114645+00:00",
       "entry": 330.04,
@@ -50,23 +33,6 @@
       "target_pct": 3.52,
       "stop_pct": 2.36,
       "hold_days_est": 5
-    },
-    {
-      "symbol": "XLF",
-      "opened_at": "2026-12-17T01:48:37.972799+00:00",
-      "entry": 53.06,
-      "stop": 51.78,
-      "target": 55.68,
-      "shares": 1.884659,
-      "cost": 100.0,
-      "tier": "WATCH",
-      "score": 52.9,
-      "mode": "eod",
-      "alerted": false,
-      "rr": 2.05,
-      "target_pct": 4.94,
-      "stop_pct": 2.41,
-      "hold_days_est": 7
     },
     {
       "symbol": "AMZN",
@@ -4478,6 +4444,54 @@
       "pnl": 6.78,
       "costs_usd": 0.0,
       "pnl_pct": 6.78
+    },
+    {
+      "symbol": "XLU",
+      "opened_at": "2026-12-12T11:04:00.892469+00:00",
+      "entry": 41.81,
+      "stop": 40.85,
+      "target": 43.61,
+      "shares": 2.391772,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 50.9,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 1.87,
+      "target_pct": 4.31,
+      "stop_pct": 2.3,
+      "hold_days_est": 6,
+      "exit": 43.61,
+      "exit_reason": "target",
+      "exit_date": "2026-12-24",
+      "closed_at": "2026-12-25T01:19:36.888592+00:00",
+      "pnl": 4.31,
+      "costs_usd": 0.0,
+      "pnl_pct": 4.31
+    },
+    {
+      "symbol": "XLF",
+      "opened_at": "2026-12-17T01:48:37.972799+00:00",
+      "entry": 53.06,
+      "stop": 51.78,
+      "target": 55.68,
+      "shares": 1.884659,
+      "cost": 100.0,
+      "tier": "WATCH",
+      "score": 52.9,
+      "mode": "eod",
+      "alerted": false,
+      "rr": 2.05,
+      "target_pct": 4.94,
+      "stop_pct": 2.41,
+      "hold_days_est": 7,
+      "exit": 55.68,
+      "exit_reason": "target",
+      "exit_date": "2026-12-24",
+      "closed_at": "2026-12-25T01:19:36.888592+00:00",
+      "pnl": 4.94,
+      "costs_usd": 0.0,
+      "pnl_pct": 4.94
     }
   ]
 }
